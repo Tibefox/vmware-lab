@@ -1,0 +1,39 @@
+# Keep the repository separate from live lab data.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.idea/
+.vscode/
+.env*
+*.key
+*.pem
+*.log
+*.vmx
+*.vmdk
+*.vmsn
+*.ova
+*.ovf
+*.class
+*.jar
+*.ear
+*.war
+*.zip
+*.doc
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.jsonl
+*.json
+*.txt
+!requirements.txt
+00 *进度.md
+04 实验截图/
+work/
+private/
+output/

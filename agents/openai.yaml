@@ -1,0 +1,4 @@
+interface:
+  display_name: "虚拟机实验与报告"
+  short_description: "用 VMware 运行课程实验，按章留存真实截图并生成和核验报告"
+  default_prompt: "使用 $vmware-lab 按本课程要求接续虚拟机实验，归档真实截图，完成并复核报告。"
