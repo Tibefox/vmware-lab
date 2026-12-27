@@ -1,4 +1,4 @@
-# vmware-lab · 虚拟机实验与报告
+# 秒杀 VMware 虚拟机实验作业的 Codex Skill
 
 给 **Windows + VMware Workstation** 实验环境用的 Codex Skill。它把运行来宾程序、采集截图、填写 Word 模板和核验报告拆成可单独执行的步骤。可以让助手操作一台已授权的实验机，也可以自己动手，只把截图归档和报告整理交给助手。
 
